@@ -20,8 +20,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={UbuntuFont.className}
-      >
+        className={UbuntuFont.className}>
         {children}
       </body>
     </html>
